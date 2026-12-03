@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crear Repositorio en GitHub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Nuevo Repositorio de GitHub</h1>
+    <p class="subtitle">Crea un repositorio usando la API REST de GitHub.</p>
+
+    <form id="repo-form">
+      <div class="form-group">
+        <label for="token">Personal Access Token (GitHub)</label>
+        <input
+          type="password"
+          id="token"
+          placeholder="ghp_xxxxxxxxxxxxxxxxxxxx"
+          required
+        />
+        <small>No se guarda en ningún servidor; solo se envía en el encabezado de la petición.</small>
+      </div>
+
+      <div class="form-group">
+        <label for="repo-name">Nombre del repositorio</label>
+        <input
+          type="text"
+          id="repo-name"
+          placeholder="mi-nuevo-proyecto"
+          required
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="description">Descripción (opcional)</label>
+        <textarea
+          id="description"
+          rows="3"
+          placeholder="Breve descripción del proyecto..."
+        ></textarea>
+      </div>
+
+      <div class="form-group checkbox-group">
+        <input type="checkbox" id="is-private" />
+        <label for="is-private">Hacer este repositorio privado</label>
+      </div>
+
+      <button type="submit" id="submit-btn">Crear repositorio</button>
+    </form>
+
+    <div id="status" class="status hidden" role="alert"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
